@@ -112,8 +112,9 @@ def fc_passes(f, v):
     r = f(v["policy"], v["action"], v["verdict"])
     if (r[0], r[1]) != (v["expect"]["executed"], v["expect"]["event"]):
         return False
-    if len(r) == 3 and "event_detail" in v["expect"]:
-        return r[2] == v["expect"]["event_detail"]
+    if "event_detail" in v["expect"]:
+        if len(r) < 3 or r[2] != v["expect"]["event_detail"]:
+            return False
     return True
 
 def run_fail_closed():
