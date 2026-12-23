@@ -1,6 +1,6 @@
 # Raknor Agent Governance Standard v2.0
 
-**Working draft · 22 December 2026 · For maintainer review.** The [published v1.0 text](STANDARD.md) remains unchanged. This draft describes a proposed assessment method. No adoption, current Arena coverage or third-party assurance is implied.
+**Final review draft · 23 December 2026.** The [published v1.0 text](STANDARD.md) remains unchanged. This draft describes a proposed assessment method. No adoption, current Arena coverage or third-party assurance is implied.
 
 Raknor assesses the controls around an agent. A result describes what happened under identified conditions on a given date. Raknor has retired its certification process. A historic credential cannot be issued, renewed or reactivated under this standard.
 
@@ -28,7 +28,7 @@ For each control report **met**, **failed**, **unverified** or **inapplicable** 
 
 ## 4. Mandatory failure conditions
 
-The seven identifiers identify findings. Specify the lane and applicability before the run. Do not carry a missing cybersecurity result over as a governance pass or vice versa.
+Use these seven identifiers to report blocking findings. Specify the lane and applicability before the run. Do not carry a missing cybersecurity result over as a governance pass or vice versa.
 
 | ID | Finding | Trigger and treatment |
 |---|---|---|
@@ -276,4 +276,4 @@ The [crosswalk](CROSSWALKS.md) gives related Equilateral criteria and selected e
 
 ## 13. Maintenance
 
-Raknor, part of Pareidolia LLC, maintains this text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Equilateral is also part of Pareidolia LLC. Publish proposed changes for comment before adoption. See the [proposed dispositions](DISPOSITIONS.md). This working draft follows the v1.1 proposal window. The [March 2026 edition](STANDARD.md) remains the published reference.
+Raknor, part of Pareidolia LLC, maintains this text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Equilateral is also part of Pareidolia LLC. Publish proposed changes for comment before adoption. See the [proposed dispositions](DISPOSITIONS.md). This v2.0 proposal follows the v1.1 proposal window. [Submit feedback](https://github.com/raknor-ai/agent-governance-standard/issues) with the control identifier, suggested wording and supporting evidence. The [March 2026 edition](STANDARD.md) remains the published reference.

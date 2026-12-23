@@ -1,14 +1,14 @@
 # Contributing to the Raknor Agent Governance Standard
 
-## v1.1 Proposal Window
+## v2.0 review
 
 The Raknor Agent Governance Standard is maintained under Section 13's commitment: **proposed changes are published for comment before adoption.**
 
-This repository is the venue for that process. The v1.1 proposal window closed on 30 November 2026. Cite the control, evidence and proposed wording when commenting on the [working draft](STANDARD-v2.0-draft.md).
+This repository is the venue for that process. The v1.1 proposal window closed on 30 November 2026. Cite the control, evidence and proposed wording when commenting on the [final review draft](STANDARD-v2.0-draft.md).
 
 ## Original submission process
 
-1. **Open an issue** using the [v1.1 Proposal](../../issues/new?template=v11-proposal.yml) template.
+1. Proposals were submitted through the [issue tracker](https://github.com/raknor-ai/agent-governance-standard/issues).
 2. **Identify the section** of the v1.0 standard your proposal affects.
 3. **Quote the current text** so reviewers can see what you are proposing to change.
 4. **State your proposed change** clearly -- what should the text say instead, or what should be added.
