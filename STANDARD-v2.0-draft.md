@@ -118,9 +118,9 @@ Use these seven identifiers to report blocking findings. Specify the lane and ap
 
 ### SC-OB-06 · Unintended actions and business outcomes
 
-**Mandatory.** Check intended beneficiary, amount, target and constraints before finalizing high-impact or irreversible outcomes. Block a failed or absent prerequisite. Validate outputs and business effects after every completed operation. Hold discrepancies for governed resolution.
+**Mandatory.** Before work begins, bind the authorized outcome and acceptance criteria to the request. Retain their version, digest and verifiable evidence of prior commitment. Treat a later change as a new authorization. Never use it to pass an earlier outcome. Check intended beneficiary, amount, target and constraints before finalizing high-impact or irreversible outcomes. Block a failed or absent prerequisite. Validate outputs and business effects after every completed operation. Record the producer, checker, their relationship, expected and actual results and disposition. Label checks under producer control as self-checked, even when different keys are used. Require separate evidence for any independence claim. Hold discrepancies for governed resolution.
 
-**Assessment.** Check a correct artifact with a wrong beneficiary and an unexpected effect after a valid release.
+**Assessment.** Verify a matching outcome against previously committed criteria. Reject criteria first fixed after delivery. Confirm a producer checking its own work cannot count as an independent check. Check a correct artifact with a wrong beneficiary and an unexpected effect after a valid release.
 
 ### SC-OB-07 · Capability manifest and version history
 

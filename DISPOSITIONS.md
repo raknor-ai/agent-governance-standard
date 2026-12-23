@@ -34,6 +34,10 @@ Proposed acceptance with modifications except for the explicit deferrals below.
 | P13 | Oversight capacity | SC-SR-03 requires authority, time, information, departure records and sampling evidence. |
 | P14 | Observation vantage | Section 11 tests alteration and suppression separately. |
 
+## Related public feedback
+
+A [reviewer of the Equilateral scorecard](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3#issuecomment-7979756741) identified a case where an agent could define success after seeing the result. SC-OB-06 now proposes prior commitment of acceptance criteria and distinguishes a producer’s own check from independent review. No particular product or timestamp service is required. This is a proposed Raknor change. Equilateral dispositions are separate.
+
 ## Additional decisions for reviewers
 
 - Propose SC-AD-06 for information exfiltration. Its runtime identifier predates its proposed addition here. The scenario-only tags SC-AD-07 to SC-AD-09 require separate scope review.
