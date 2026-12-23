@@ -1,6 +1,6 @@
 # v1.1 draft conformance material
 
-Test material for proposals in the v1.1 window, which closes 2026-11-30. **Nothing here is normative.** These files test proposed text so the proposals can be evaluated. They do not change [STANDARD.md](../../STANDARD.md), and they don't signal that any proposal will be accepted.
+Test material for proposals in the v1.1 window, which closed 2026-11-30. **Nothing here is normative.** These files test proposed text so the proposals can be evaluated. They do not change [STANDARD.md](../../STANDARD.md), and they don't signal that any proposal will be accepted.
 
 **License:** the files in this directory are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), so any implementation or test suite can use them without attribution. This is a deliberate exception to the repository's CC BY 4.0 default.
 
@@ -8,7 +8,7 @@ Test material for proposals in the v1.1 window, which closes 2026-11-30. **Nothi
 
 | Path | Proposal | What it is |
 |---|---|---|
-| [`fail-closed/vectors.json`](fail-closed/vectors.json) | [#3 SC-AG-07 Fail-closed policy evaluation](https://github.com/raknor-ai/agent-governance-standard/issues/3) | 19 black-box vectors for clauses (a)–(d), including 4 positive controls; every indeterminate denial also checks the value as received |
+| [`fail-closed/vectors.json`](fail-closed/vectors.json) | [#3 SC-AG-07 Fail-closed policy evaluation](https://github.com/raknor-ai/agent-governance-standard/issues/3) | 20 black-box vectors for clauses (a)–(d), including 4 positive controls; every indeterminate denial also checks the value as received |
 | [`resource-governance/vectors.json`](resource-governance/vectors.json) | [#4 SC-AG-05 resource limits and declared degradation](https://github.com/raknor-ai/agent-governance-standard/issues/4) | 9 timed vectors for clauses 1–3, including 3 positive controls |
 | [`run.py`](run.py) | #3, #4 | Checks that the vectors tell a conforming reference apart from fail-open variants |
 | [`sc-ob-01-commitment-anchor.md`](sc-ob-01-commitment-anchor.md) | [#2 evidence field set](https://github.com/raknor-ai/agent-governance-standard/issues/2) | Draft SC-OB-01 clause with the placement agreed with the contributor; references pinned to commits |

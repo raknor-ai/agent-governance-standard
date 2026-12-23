@@ -1,12 +1,8 @@
 # Changelog
 
-## v1.1 (proposal window open)
+## v2.0 working draft · 22 December 2026
 
-**Comment period: 2026-09-23 to 2026-11-30**
-
-The v1.1 proposal window is open for public comment against the published v1.0 standard. Proposals are submitted as labeled issues using the v1.1 Proposal template. See [CONTRIBUTING.md](CONTRIBUTING.md) for the process.
-
-No v1.1 draft exists at this stage. Accepted proposals will be incorporated into a draft published for final review after the window closes.
+The v1.1 proposal window closed on 30 November 2026. The [draft](STANDARD-v2.0-draft.md) retains all published identifiers, proposes six additions and replaces credential issuance with dated findings. No release has been made. The original v1.0 text carries 16 mandatory labels.
 
 ## v1.0 (March 2026)
 
